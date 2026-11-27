@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+reports/network_traffic.db
+reports/packet_log.json
+reports/alerts.log
